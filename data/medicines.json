@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "name": "Парацетамол 500 мг",
+        "category": "Знеболювальні",
+        "manufacturer": "Дарниця",
+        "price": 45.50,
+        "stock_quantity": 120,
+        "requires_prescription": false
+    },
+    {
+        "id": 2,
+        "name": "Ібупрофен 400 мг",
+        "category": "Знеболювальні",
+        "manufacturer": "Фармак",
+        "price": 78.00,
+        "stock_quantity": 85,
+        "requires_prescription": false
+    },
+    {
+        "id": 3,
+        "name": "Амоксицилін 500 мг",
+        "category": "Антибіотики",
+        "manufacturer": "Артеріум",
+        "price": 165.25,
+        "stock_quantity": 40,
+        "requires_prescription": true
+    },
+    {
+        "id": 4,
+        "name": "Азитроміцин 500 мг",
+        "category": "Антибіотики",
+        "manufacturer": "КРКА",
+        "price": 210.00,
+        "stock_quantity": 32,
+        "requires_prescription": true
+    },
+    {
+        "id": 5,
+        "name": "Вітамін C 1000 мг",
+        "category": "Вітаміни",
+        "manufacturer": "Solgar",
+        "price": 340.00,
+        "stock_quantity": 60,
+        "requires_prescription": false
+    },
+    {
+        "id": 6,
+        "name": "Лоратадин 10 мг",
+        "category": "Антигістамінні",
+        "manufacturer": "Дарниця",
+        "price": 52.80,
+        "stock_quantity": 95,
+        "requires_prescription": false
+    },
+    {
+        "id": 7,
+        "name": "Омепразол 20 мг",
+        "category": "Гастроентерологія",
+        "manufacturer": "Борщагівський ХФЗ",
+        "price": 94.00,
+        "stock_quantity": 55,
+        "requires_prescription": false
+    }
+]
